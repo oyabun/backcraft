@@ -1,0 +1,10 @@
+#tools{position:absolute;left:50%;bottom:46px;transform:translateX(-50%);z-index:2;display:flex;align-items:center;gap:2px;padding:5px;max-width:calc(100% - 24px);overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:0 6px 24px rgba(10,12,20,.22)}
+.tool{width:36px;height:36px;flex:none;border:0;background:none;border-radius:8px;display:grid;place-items:center;cursor:pointer;color:var(--muted)}
+.tool:hover{background:var(--raised);color:var(--ink)}
+.tool[aria-pressed="true"]{background:var(--ink);color:var(--panel)}
+.tool svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.tgrip{display:grid;place-items:center;flex:none;width:16px;height:30px;color:var(--muted);cursor:grab;touch-action:none}
+.tgrip:hover{color:var(--ink)}
+.tgrip:active{cursor:grabbing}
+.tgrip svg{width:8px;height:14px;fill:currentColor}
+.tsep{width:1px;height:22px;background:var(--line);margin:0 5px;flex:none}

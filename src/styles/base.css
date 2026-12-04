@@ -1,0 +1,16 @@
+:root{
+  /* Plan: mesa de pruebas de imprenta. Neutros frios con sesgo azul marino (tinta de naipe), acento rojo de palo.
+     El lienzo manda; barra, carril de herramientas e inspector callados. Guias en magenta y cian de preimpresion. */
+  --canvas:#cdd1d9; --panel:#f2f3f6; --raised:#ffffff; --ink:#151a2d; --muted:#5a6173; --line:#c6cbd4;
+  --accent:#bf2a32; --on-accent:#ffffff; --sel:#0a84d6; --guide:#e6177a;
+  --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif; --ui:"Archivo","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--canvas:#15171d;--panel:#21242c;--raised:#2b2f39;--ink:#e9ebf1;--muted:#9da4b4;--line:#3b404d;--accent:#e9565c;--on-accent:#1b0809;--sel:#4db2ff;--guide:#ff5aa8;color-scheme:dark}}
+:root[data-theme="dark"]{--canvas:#15171d;--panel:#21242c;--raised:#2b2f39;--ink:#e9ebf1;--muted:#9da4b4;--line:#3b404d;--accent:#e9565c;--on-accent:#1b0809;--sel:#4db2ff;--guide:#ff5aa8;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--panel);color:var(--ink);font:13px/1.35 var(--ui);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sel);outline-offset:1px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

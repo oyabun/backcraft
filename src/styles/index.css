@@ -1,0 +1,7 @@
+/* en este orden: las reglas posteriores ganan (overrides.css es la capa de pulido) */
+@import './base.css';
+@import './layout.css';
+@import './toolbar.css';
+@import './stage.css';
+@import './inspector.css';
+@import './overrides.css';

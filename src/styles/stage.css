@@ -1,0 +1,19 @@
+#stageWrap{position:relative;background:var(--canvas);min-width:0;min-height:0;overflow:hidden}
+#stage{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;user-select:none;-webkit-user-select:none}
+#status{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:6px 10px;font-size:11.5px;color:var(--muted);background:var(--panel);border-top:1px solid var(--line)}
+#hint{flex:1 1 240px;min-width:0}
+.gridl{stroke:var(--ink);opacity:.16;fill:none}
+.mask{fill:var(--canvas);opacity:.6}.mask.solid{opacity:1}
+.halo{fill:none;stroke:#fff;opacity:.7}
+.trim{fill:none;stroke:#151a2d}
+.bleed{fill:none;stroke:var(--accent)}
+.safe{fill:none;stroke:var(--sel)}
+.axis{fill:none;stroke:var(--guide)}.axisdot{fill:var(--guide);stroke:#fff}
+.selpath{fill:none;stroke:var(--sel)}
+.selbox{fill:none;stroke:var(--sel);opacity:.9;pointer-events:none}
+.bzl{fill:none;stroke:var(--sel);opacity:.8}.bzh{fill:#fff;stroke:var(--sel)}
+.hnd{fill:#fff;stroke:var(--sel)}.hnd.on{fill:var(--sel);stroke:#fff}
+.dpt{fill:#fff;stroke:var(--guide)}
+.snapm{fill:none;stroke:var(--guide)}
+#toast{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ink);color:var(--panel);padding:7px 12px;border-radius:6px;font-size:12px;max-width:80%;pointer-events:none;opacity:0;transition:opacity .2s}
+#toast.on{opacity:1}
